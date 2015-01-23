@@ -101,7 +101,7 @@ The following tools are required in order to build the Movement Analysis Engine 
 
 Do
 
-1. ./configure --prefix=/usr/lib
+1. ./configure --prefix=/usr/lib/
 2. make
 3. sudo make install
 
