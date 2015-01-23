@@ -12,15 +12,15 @@ Detailed build instructions for different platforms are provided in here.
 **Requirements**
 The following tools are required in order to build the Movement Analysis Engine from source on a windows machine.
 
-* GIT (e.g. [https://msysgit.github.io/](MSYSGIT))
-* [https://eclipse.org/cdt/](Eclipse-CDT)
-* [http://www.mingw.org/](MinGW) 
+* GIT (e.g. [[MSYSGIT|https://msysgit.github.io/]])
+* [[Eclipse-CDT|https://eclipse.org/cdt/]]
+* [[MinGW|http://www.mingw.org/]]
 
 ### Building libmae
 
 **Dependencies**
-* [http://opencv.org/](OpenCV)
-* [http://libxmlplusplus.sourceforge.net/](libxml++) (which provides C++ bindings for [http://xmlsoft.org/](libxml2))
+* [[OpenCV|http://opencv.org/]]
+* [[libxml++|http://libxmlplusplus.sourceforge.net/]] (which provides C++ bindings for [[libxml2|http://xmlsoft.org/]])
 
 For both libraries, MinGW binaries can be downloaded. libxml++ is included in the [http://www.gtkmm.org/en/](gtkmm) windows package and can be installed with it. 
 
@@ -41,7 +41,7 @@ More information will be added here soon.
 
 **Dependencies**
 * libmae (see above)
-* [http://www.boost.org/](Boost)
+* [[Boost|http://www.boost.org/]]
 
 **Build Steps**
 
@@ -56,7 +56,7 @@ More information will be added here soon.
 
 **Dependencies**
 * libmae (see above)
-* [http://www.libsdl.org/](SDL 2.0)
+* [[SDL 2.0|http://www.libsdl.org/]]
 
 MinGW binaries for SDL can be downloaded.
 
@@ -73,7 +73,7 @@ MinGW binaries for SDL can be downloaded.
 
 **Dependencies**
 * libmae (see above)
-* [http://structure.io/openni](OpenNI/NiTE)
+* [[OpenNI/NiTE|http://structure.io/openni]]
 
 Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to find. Typically they are shipped with depth sensors depending on OpenNI. Additionally, they can be found on different websites (search for "openni nite download"). However, libmae does not dependend on the NiTE skeleton. Not using NiTE requires you to implement your own skeleton generator from the raw sensor data (image+depth). An interesting project to be mentioned here is the [https://github.com/joaquimrocha/Skeltrack](Skeltrack) library.
 
@@ -93,7 +93,7 @@ Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to fin
 The following tools are required in order to build the Movement Analysis Engine from source on a linux machine.
 
 * GIT
-* [https://eclipse.org/cdt/](Eclipse-CDT) for compiling the eclipse project / autotools configure-make-install is also provided
+* [[Eclipse-CDT|https://eclipse.org/cdt/]] for compiling the eclipse project / autotools configure-make-install is also provided
 * GCC
 
 
