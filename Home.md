@@ -8,5 +8,6 @@
 
 
 Continue with:
+* [[Getting Started|GettingStarted]]
 * [[Documentation|Documentation]]
 * [[ChangeLogs|ChangeLogs]]
