@@ -3,7 +3,7 @@
 ***
 [[Home|Home]]
 
-### Getting Started
+## Getting Started
 
 In the following detailed installation instruction on how to install/build the Movement Analysis Engine are provided.
 
