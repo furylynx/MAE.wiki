@@ -6,6 +6,6 @@
 
 Below the change logs for each library part:
 * [[libmae|changelog_libmae]]
-* [[libmae_eventing|changelog_libmae]]
-* [[libmae_demo|changelog_libmae]]
-* [[libmae_nite|changelog_libmae]]
+* [[libmae_eventing|changelog_libmae_eventing]]
+* [[libmae_demo|changelog_libmae_demo]]
+* [[libmae_nite|changelog_libmae_nite]]
