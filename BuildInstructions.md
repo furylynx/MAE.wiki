@@ -1,0 +1,112 @@
+## Movement Analysis Engine 
+[[ https://raw.githubusercontent.com/furylynx/MAE/master/mae_small.png | alt=MAE Logo | height = 100px ]] 
+***
+
+## Build Instructions
+
+Detailed build instructions for different platforms are provided in here.
+
+
+## Build On Windows
+
+**Requirements**
+The following tools are required in order to build the Movement Analysis Engine from source on a windows machine.
+
+* GIT (e.g. [https://msysgit.github.io/](MSYSGIT))
+* [https://eclipse.org/cdt/](Eclipse-CDT)
+* [http://www.mingw.org/](MinGW) 
+
+### Building libmae
+
+**Dependencies**
+* [http://opencv.org/](OpenCV)
+* [http://libxmlplusplus.sourceforge.net/](libxml++) (which provides C++ bindings for [http://xmlsoft.org/](libxml2))
+
+For both libraries, MinGW binaries can be downloaded. libxml++ is included in the [http://www.gtkmm.org/en/](gtkmm) windows package and can be installed with it. 
+
+**Build Steps**
+
+1. Install the required tools and libraries mentioned above
+2. Clone the Git repository
+3. Open the libmae project in eclipse
+4. Setup eclipse to use MinGW
+5. Modify Include/library directories
+6. Compile the project
+
+More information will be added here soon.
+
+
+
+### Building libmae_eventing
+
+**Dependencies**
+* libmae (see above)
+* [http://www.boost.org/](Boost)
+
+**Build Steps**
+
+1. (Install the required tools and libraries mentioned above)
+2. (Clone the Git repository)
+3. Open the libmae_eventing project in eclipse
+4. Setup eclipse to use MinGW
+5. Modify Include/library directories
+6. Compile the project
+
+### Building libmae_demo
+
+**Dependencies**
+* libmae (see above)
+* [http://www.libsdl.org/](SDL 2.0)
+
+MinGW binaries for SDL can be downloaded.
+
+**Build Steps**
+
+1. (Install the required tools and libraries mentioned above)
+2. (Clone the Git repository)
+3. Open the libmae_demo project in eclipse
+4. Setup eclipse to use MinGW
+5. Modify Include/library directories
+6. Compile the project
+
+### Building libmae_nite
+
+**Dependencies**
+* libmae (see above)
+* [http://structure.io/openni](OpenNI/NiTE)
+
+Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to find. Typically they are shipped with depth sensors depending on OpenNI. Additionally, they can be found on different websites (search for "openni nite download"). However, libmae does not dependend on the NiTE skeleton. Not using NiTE requires you to implement your own skeleton generator from the raw sensor data (image+depth). An interesting project to be mentioned here is the [https://github.com/joaquimrocha/Skeltrack](Skeltrack) library.
+
+**Build Steps**
+
+1. (Install the required tools and libraries mentioned above)
+2. (Clone the Git repository)
+3. Open the libmae_nite project in eclipse
+4. Setup eclipse to use MinGW
+5. Modify Include/library directories
+6. Compile the project
+
+
+## Build On Linux
+
+**Requirements**
+The following tools are required in order to build the Movement Analysis Engine from source on a linux machine.
+
+* GIT
+* [https://eclipse.org/cdt/](Eclipse-CDT) for compiling the eclipse project / autotools configure-make-install is also provided
+* GCC
+
+
+### Building the Movement Analysis Engine using Autotools Scripts
+
+Do
+1. ./configure --prefix=/usr/lib
+2. make
+3. sudo make install
+for each project beginning with the libmae project (it is required for all other libmae_* projects). Configure will check for the required libraries (see dependencies for each libmae* project).
+
+! Please note that the configure scripts are not available, yet.
+
+### Building the Movement Analysis Engine using Eclipse
+
+Instructions will be provided soon.
