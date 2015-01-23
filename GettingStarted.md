@@ -1,0 +1,12 @@
+## Movement Analysis Engine 
+[[ https://raw.githubusercontent.com/furylynx/MAE/master/mae_small.png | alt=MAE Logo | height = 100px ]] 
+***
+
+### Getting Started
+
+In the following detailed installation instruction on how to install/build the Movement Analysis Engine are provided.
+
+If you want to compile the Movement Analysis Engine from sources see [[Build Intructions|BuildInstructions]].
+
+Binaries are provided for:
+* [[Windows|WindowsBinaries]]
