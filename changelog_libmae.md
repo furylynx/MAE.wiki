@@ -2,6 +2,6 @@
 ***
 [[Home]] > [[ChangeLogs]]
 
-## ChangeLog for libmae
+## Change Log for libmae
 
 [[ChangeLog File | https://raw.githubusercontent.com/furylynx/MAE/master/libmae/ChangeLog]]
