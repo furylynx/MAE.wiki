@@ -9,4 +9,4 @@
 
 Continue with:
 * [[Documentation|Documentation]]
-* [[ChangeLog|ChangeLog]]
+* [[ChangeLogs|ChangeLogs]]
