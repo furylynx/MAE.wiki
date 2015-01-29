@@ -25,7 +25,7 @@ The following tools are required in order to build the Movement Analysis Engine 
 * [[OpenCV|http://opencv.org/]]
 * [[libxml++|http://libxmlplusplus.sourceforge.net/]] (which provides C++ bindings for [[libxml2|http://xmlsoft.org/]])
 
-For both libraries, MinGW binaries can be downloaded. libxml++ is included in the [http://www.gtkmm.org/en/](gtkmm) windows package and can be installed with it. 
+MinGW binaries for libxml++ are included in the [http://www.gtkmm.org/en/](gtkmm) windows package and can be installed with it. OpenCV is distributed with support for MinGW in some versions and might have to be build from sources. A description on how to compile OpenCV from sources can be found [[here|Build OpenCV]].
 
 **Build Steps**
 
