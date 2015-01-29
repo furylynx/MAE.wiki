@@ -13,41 +13,36 @@ MinGW has an error on string conversions that is currently not fixed. For detail
 The definition of the `_GLIBCXX_HAVE_BROKEN_VSWPRINTF` flag hides the string conversion function in the file `MinGW\lib\gcc\mingw32\$VERSION$\include\c++\bits\basic_string.h`. Remove the flag from the occurence in the if macro and move it right in front of the function with the first usage of `std::vswprintf`.
 
 For example (for MinGW using GCC 4.8.1):
-`
-#if (((__cplusplus >= 201103L) && defined(_GLIBCXX_USE_C99)) \
-                 && !defined(_GLIBCXX_HAVE_BROKEN_VSWPRINTF))
-`
+
+`#if (((__cplusplus >= 201103L) && defined(_GLIBCXX_USE_C99)) \
+                 && !defined(_GLIBCXX_HAVE_BROKEN_VSWPRINTF))`
 
 to 
 
-`
-#if ((__cplusplus >= 201103L) && defined(_GLIBCXX_USE_C99))
-`
+`#if ((__cplusplus >= 201103L) && defined(_GLIBCXX_USE_C99))`
 
 and additional 
-`
-#if  !defined(_GLIBCXX_HAVE_BROKEN_VSWPRINTF)
-`
+
+`#if  !defined(_GLIBCXX_HAVE_BROKEN_VSWPRINTF)`
+
 in front of 
-`
-  inline wstring
+
+`inline wstring
   to_wstring(int __val)
   { return __gnu_cxx::__to_xstring<wstring>(&std::vswprintf, 4 * sizeof(int),
-					    L"%d", __val); }
-`
+					    L"%d", __val); }`
 
 and an 
-`
-#endif
-`
+
+`#endif`
+
 after
-`
-  inline wstring
+
+`inline wstring
   to_wstring(long double __val)
   {
     const int __n =
       __gnu_cxx::__numeric_traits<long double>::__max_exponent10 + 20;
     return __gnu_cxx::__to_xstring<wstring>(&std::vswprintf, __n,
 					    L"%Lf", __val);
-  }
-`
+  }`
