@@ -18,7 +18,6 @@ The following tools are required in order to build the Movement Analysis Engine 
 * [[MinGW|http://www.mingw.org/]]
 * [[JDK|http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html]]
 
-Please note that MinGW has an error on string conversions that is currently not fixed. A description on how to handle this issue is given [[here|MinGWStringConversionIssue]].
 
 ### Building libmae
 
