@@ -15,7 +15,7 @@ The following tools are required in order to build the Movement Analysis Engine 
 
 * GIT (e.g. [[MSYSGIT|https://msysgit.github.io/]])
 * [[Eclipse-CDT|https://eclipse.org/cdt/]]
-* [[MinGW|http://www.mingw.org/]]
+* [[MinGW|http://win-builds.org/download.html]]
 * [[JDK|http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html]]
 
 
