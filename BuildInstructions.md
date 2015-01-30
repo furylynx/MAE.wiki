@@ -31,7 +31,7 @@ MinGW binaries for libxml++ are included in the [http://www.gtkmm.org/en/](gtkmm
 
 **Build Steps**
 
-1) (Install the required tools and libraries mentioned above)
+1) Install the required tools and libraries mentioned above
 
 Libraries are not required when you use the shipped binaries for MinGW.
 
