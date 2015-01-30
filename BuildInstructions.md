@@ -15,7 +15,7 @@ The following tools are required in order to build the Movement Analysis Engine 
 
 * GIT (e.g. [[MSYSGIT|https://msysgit.github.io/]])
 * [[Eclipse-CDT|https://eclipse.org/cdt/]]
-* [[MinGW|http://win-builds.org/download.html]]
+* [[MinGW|http://win-builds.org/download.html]] ([[Install MinGW on Windows|InstallMinGWOnWindows]])
 * [[JDK|http://www.oracle.com/technetwork/articles/javase/index-jsp-138363.html]]
 
 
@@ -31,15 +31,29 @@ MinGW binaries for libxml++ are included in the [http://www.gtkmm.org/en/](gtkmm
 
 **Build Steps**
 
-1. Install the required tools and libraries mentioned above
+1. (Install the required tools and libraries mentioned above)
+
+Libraries are not required when you use the shipped binaries for MinGW.
+
 2. Clone the Git repository
+
+Type ´git clone -b master´ in terminal.
+
 3. Open the libmae project in eclipse
+
+´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones. After the import is done, open the libmae project in your workspace.
+
 4. Setup eclipse to use MinGW
+
+MinGW is already chosen for build when selecting the ´Release-W64´ or ´Release-W64-static´ build configuration (´Project > Build Configurations > Set Active > $RELEASE$´). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and ´make.exe´ must be present.
+
 5. Modify Include/library directories
+
+Modify the ´GNU C++´ Includes ´C:/Program Files/Java/jdk1.8.0_05/include/´, ´C:/Program Files/Java/jdk1.8.0_05/include/win32/´, ´C:/MinGW-W64/mingw64/include/´ and ´C:/MinGW-W64/mingw64/x86_64-w64-mingw32/include/c++´ according to your MinGW and Java versions and paths. These settings are available on ´Project settings > C/C++ General > Paths and Symbols´ when selecting the Build configuration (e.g. ´Release-W64´).
+
+Further modification are required when using other paths for the required libraries (Includes and Library Paths).
+
 6. Compile the project
-
-More information will be added here soon.
-
 
 
 ### Building libmae_eventing
@@ -51,8 +65,18 @@ More information will be added here soon.
 **Build Steps**
 
 1. (Install the required tools and libraries mentioned above)
+
+Libraries are not required when you use the shipped binaries for MinGW.
+
 2. (Clone the Git repository)
+
+Type ´git clone -b master´ in terminal.
+
 3. Open the libmae_eventing project in eclipse
+
+(´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
+Open the libmae_eventing project in your workspace.
+
 4. Setup eclipse to use MinGW
 5. Modify Include/library directories
 6. Compile the project
@@ -68,8 +92,18 @@ MinGW binaries for SDL can be downloaded.
 **Build Steps**
 
 1. (Install the required tools and libraries mentioned above)
+
+Libraries are not required when you use the shipped binaries for MinGW.
+
 2. (Clone the Git repository)
+
+Type ´git clone -b master´ in terminal.
+
 3. Open the libmae_demo project in eclipse
+
+(´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
+Open the libmae_demo project in your workspace.
+
 4. Setup eclipse to use MinGW
 5. Modify Include/library directories
 6. Compile the project
@@ -85,8 +119,18 @@ Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to fin
 **Build Steps**
 
 1. (Install the required tools and libraries mentioned above)
+
+Libraries are not required when you use the shipped binaries for MinGW.
+
 2. (Clone the Git repository)
+
+Type ´git clone -b master´ in terminal.
+
 3. Open the libmae_nite project in eclipse
+
+(´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
+Open the libmae_nite project in your workspace.
+
 4. Setup eclipse to use MinGW
 5. Modify Include/library directories
 6. Compile the project
