@@ -22,6 +22,8 @@ The following tools are required in order to build the Movement Analysis Engine 
 ### Building libmae
 
 **Dependencies**
+MinGW Windows binaries for these dependencies are included in the libmae/lib folder. However, you can download these libraries on your own and link against them instead of the shipped ones.
+
 * [[OpenCV|http://opencv.org/]]
 * [[libxml++|http://libxmlplusplus.sourceforge.net/]] (which provides C++ bindings for [[libxml2|http://xmlsoft.org/]])
 
