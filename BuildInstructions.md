@@ -78,7 +78,9 @@ Type ´git clone -b master´ in terminal.
 Open the libmae_eventing project in your workspace.
 
 4) Setup eclipse to use MinGW
+
 5) Modify Include/library directories
+
 6) Compile the project
 
 ### Building libmae_demo
@@ -105,7 +107,9 @@ Type ´git clone -b master´ in terminal.
 Open the libmae_demo project in your workspace.
 
 4) Setup eclipse to use MinGW
+
 5) Modify Include/library directories
+
 6) Compile the project
 
 ### Building libmae_nite
@@ -132,7 +136,9 @@ Type ´git clone -b master´ in terminal.
 Open the libmae_nite project in your workspace.
 
 4) Setup eclipse to use MinGW
+
 5) Modify Include/library directories
+
 6) Compile the project
 
 
