@@ -148,7 +148,7 @@ Open the libmae_nite project in your workspace.
 The following tools are required in order to build the Movement Analysis Engine from source on a linux machine.
 
 * GIT
-* [[Eclipse-CDT|https://eclipse.org/cdt/]] for compiling the eclipse project / autotools configure-make-install is also provided
+* [[Eclipse-CDT|https://eclipse.org/cdt/]] for compiling the eclipse project
 * GCC
 
 
