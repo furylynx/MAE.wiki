@@ -64,22 +64,22 @@ Further modification are required when using other paths for the required librar
 
 **Build Steps**
 
-1. (Install the required tools and libraries mentioned above)
+1) (Install the required tools and libraries mentioned above)
 
 Libraries are not required when you use the shipped binaries for MinGW.
 
-2. (Clone the Git repository)
+2) (Clone the Git repository)
 
 Type ´git clone -b master´ in terminal.
 
-3. Open the libmae_eventing project in eclipse
+3) Open the libmae_eventing project in eclipse
 
 (´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
 Open the libmae_eventing project in your workspace.
 
-4. Setup eclipse to use MinGW
-5. Modify Include/library directories
-6. Compile the project
+4) Setup eclipse to use MinGW
+5) Modify Include/library directories
+6) Compile the project
 
 ### Building libmae_demo
 
@@ -91,22 +91,22 @@ MinGW binaries for SDL can be downloaded.
 
 **Build Steps**
 
-1. (Install the required tools and libraries mentioned above)
+1) (Install the required tools and libraries mentioned above)
 
 Libraries are not required when you use the shipped binaries for MinGW.
 
-2. (Clone the Git repository)
+2) (Clone the Git repository)
 
 Type ´git clone -b master´ in terminal.
 
-3. Open the libmae_demo project in eclipse
+3) Open the libmae_demo project in eclipse
 
 (´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
 Open the libmae_demo project in your workspace.
 
-4. Setup eclipse to use MinGW
-5. Modify Include/library directories
-6. Compile the project
+4) Setup eclipse to use MinGW
+5) Modify Include/library directories
+6) Compile the project
 
 ### Building libmae_nite
 
@@ -118,22 +118,22 @@ Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to fin
 
 **Build Steps**
 
-1. (Install the required tools and libraries mentioned above)
+1) (Install the required tools and libraries mentioned above)
 
 Libraries are not required when you use the shipped binaries for MinGW.
 
-2. (Clone the Git repository)
+2) (Clone the Git repository)
 
 Type ´git clone -b master´ in terminal.
 
-3. Open the libmae_nite project in eclipse
+3) Open the libmae_nite project in eclipse
 
 (´File > Import´ then select ´General > Existing projects into workspace´ and choose the ´MAE´ root folder. Eclipse should find several projects including the libmae* ones.)
 Open the libmae_nite project in your workspace.
 
-4. Setup eclipse to use MinGW
-5. Modify Include/library directories
-6. Compile the project
+4) Setup eclipse to use MinGW
+5) Modify Include/library directories
+6) Compile the project
 
 
 ## Build On Linux
