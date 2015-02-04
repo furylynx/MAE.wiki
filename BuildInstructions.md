@@ -79,6 +79,8 @@ Open the libmae_eventing project in your workspace.
 
 4) Setup eclipse to use MinGW
 
+MinGW is already chosen for build when selecting the ´Release-W64´ or ´Release-W64-static´ build configuration (´Project > Build Configurations > Set Active > $RELEASE$´). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and ´make.exe´ must be present.
+
 5) Modify Include/library directories
 
 6) Compile the project
@@ -107,6 +109,8 @@ Type ´git clone -b master´ in terminal.
 Open the libmae_demo project in your workspace.
 
 4) Setup eclipse to use MinGW
+
+MinGW is already chosen for build when selecting the ´Release-W64´ or ´Release-W64-static´ build configuration (´Project > Build Configurations > Set Active > $RELEASE$´). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and ´make.exe´ must be present.
 
 5) Modify Include/library directories
 
@@ -137,7 +141,13 @@ Open the libmae_nite project in your workspace.
 
 4) Setup eclipse to use MinGW
 
+MinGW is already chosen for build when selecting the ´Release-W64´ or ´Release-W64-static´ build configuration (´Project > Build Configurations > Set Active > $RELEASE$´). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and ´make.exe´ must be present.
+
 5) Modify Include/library directories
+
+Modify the `GNU C++` Includes `C:/Program Files/Java/jdk1.8.0_05/include/`, `C:/Program Files/Java/jdk1.8.0_05/include/win32/`, `C:/MinGW-W64/mingw64/include/` and `C:/MinGW-W64/mingw64/x86_64-w64-mingw32/include/c++` according to your MinGW and Java versions and paths. These settings are available on ´Project settings > C/C++ General > Paths and Symbols´ when selecting the Build configuration (e.g. ´Release-W64´).
+
+For OpenNI/NiTE the following paths must be modified according to your system: `C:/OpenNI/include/ni/` and `C:/OpenNI/include/nite/`.
 
 6) Compile the project
 
