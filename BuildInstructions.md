@@ -83,6 +83,10 @@ MinGW is already chosen for build when selecting `Release-W64` build configurati
 
 5) Modify Include/library directories
 
+Modify the `GNU C++` Includes `C:/MinGW-W64/mingw64/include/` and `C:/MinGW-W64/mingw64/x86_64-w64-mingw32/include/c++` according to your MinGW version and path. These settings are available on `Project settings > C/C++ General > Paths and Symbols` when selecting the Build configuration (e.g. `Release-W64`).
+
+Further modification are required when using other paths for the required libraries (Includes and Library Paths).
+
 6) Compile the project
 
 ### Building libmae_demo
@@ -113,6 +117,10 @@ Open the libmae_demo project in your workspace.
 MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and `make.exe` must be present.
 
 5) Modify Include/library directories
+
+Modify the `GNU C++` Includes `C:/MinGW-W64/mingw64/include/` and `C:/MinGW-W64/mingw64/x86_64-w64-mingw32/include/c++` according to your MinGW version and path. These settings are available on `Project settings > C/C++ General > Paths and Symbols` when selecting the Build configuration (e.g. `Release-W64`).
+
+Further modification are required when using other paths for the required libraries (Includes and Library Paths).
 
 6) Compile the project
 
