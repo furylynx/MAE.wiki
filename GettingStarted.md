@@ -10,3 +10,6 @@ If you want to compile the Movement Analysis Engine from sources see [[Build Ins
 
 Binaries are provided for:
 * [[Windows|WindowsBinaries]]
+
+
+If you want to know how to use the Movement Analysis Engine in your project go to the [[Movement Analysis HOWTO|MAEHOWTO]]
