@@ -36,4 +36,4 @@
 // TODO more details
 
 
-[[Back to the tutorials page|Tutorials]] - [[Next (general BVH reading)|GeneralBVHReading]]
+[[Back to the tutorials page|Tutorials]] - [[Next (General BVH Reading)|GeneralBVHReading]]
