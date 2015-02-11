@@ -12,4 +12,4 @@ Binaries are provided for:
 * [[Windows|WindowsBinaries]]
 
 
-If you want to know how to use the Movement Analysis Engine in your project go to the [[Movement Analysis HOWTO|MAEHOWTO]]
+If you want to know how to use the Movement Analysis Engine in your project go to the [[HOWTO|HOWTO]] page.
