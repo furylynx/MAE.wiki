@@ -9,4 +9,5 @@
 Continue with:
 * [[Getting Started|GettingStarted]]
 * [[Documentation|Documentation]]
+* [[Tutorials|Tutorials]]
 * [[ChangeLogs|ChangeLogs]]
