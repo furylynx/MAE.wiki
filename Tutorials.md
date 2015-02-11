@@ -8,3 +8,6 @@ On these pages, some tutorials are given on how the Movement Analysis Engine is 
 
 1. [[First Steps - BVH Reading|BVHReading]]
 2. [[General BVH Reading|GeneralBVHReading]]
+
+
+See the projects in the [[samples|https://github.com/furylynx/MAE/tree/master/samples]] folder for more details.
