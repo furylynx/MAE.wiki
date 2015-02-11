@@ -4,7 +4,6 @@
 
 ## First Steps - BVH Reading
 
-`
 	//create a bvh controller for bvh file reading
 	mae::fl::bvh_controller reader = mae::fl::bvh_controller();
 
@@ -32,7 +31,7 @@
 
 	//print the sequence in the svg format (landscape format, 1920x1080)
 	sequence->svg_file("file.svg", 1080, 1920); 
-`
+
 
 // TODO more details
 
