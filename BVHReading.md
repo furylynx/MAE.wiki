@@ -36,4 +36,6 @@
 // TODO more details
 
 
-[[Back to the tutorials page|Tutorials]] - [[Next (General BVH Reading)|GeneralBVHReading]]
+[[code|https://github.com/furylynx/MAE/blob/master/samples/tutorial-bvhreader/src/tutorial-bvhreader.cpp]]
+
+[[Back to the tutorials page|Tutorials]] | [[Next (General BVH Reading)|GeneralBVHReading]]
