@@ -130,7 +130,7 @@ Further modification are required when using other paths for the required librar
 * libmae (see above)
 * [[OpenNI/NiTE|http://structure.io/openni]]
 
-Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to find. Typically they are shipped with depth sensors depending on OpenNI. Additionally, they can be found on different websites (search for "openni nite download"). However, libmae does not dependend on the NiTE skeleton. Not using NiTE requires you to implement your own skeleton generator from the raw sensor data (image+depth). An interesting project to be mentioned here is the [https://github.com/joaquimrocha/Skeltrack](Skeltrack) library.
+Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to find. Typically they are shipped with depth sensors depending on OpenNI. Additionally, they can be found on different websites (search for "openni nite download"). However, libmae does not dependend on the NiTE skeleton. Not using NiTE requires you to implement your own skeleton generator from the raw sensor data (image+depth). An interesting project to be mentioned here is the [[Skeltrack|https://github.com/joaquimrocha/Skeltrack]] library.
 
 **Build Steps**
 
@@ -155,7 +155,7 @@ MinGW is already chosen for build when selecting `Release-W64` build configurati
 
 Modify the `GNU C++` Includes `C:/Program Files/Java/jdk1.8.0_05/include/`, `C:/Program Files/Java/jdk1.8.0_05/include/win32/`, `C:/MinGW-W64/mingw64/include/` and `C:/MinGW-W64/mingw64/x86_64-w64-mingw32/include/c++` according to your MinGW and Java versions and paths. These settings are available on `Project settings > C/C++ General > Paths and Symbols` when selecting the Build configuration (e.g. `Release-W64`).
 
-For OpenNI/NiTE the following paths must be modified according to your system: `C:/OpenNI/include/ni/` and `C:/OpenNI/include/nite/`. Furthermore, the library paths must be modified according to your system: `C:/OpenNI/mingw/x86_64/bin` and `C:/OpenNI/mingw/x86_64/lib`.
+Further modification are required when using other paths for the required libraries (Includes and Library Paths).
 
 6) Compile the project
 
