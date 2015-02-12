@@ -2,7 +2,7 @@
 ***
 [[Home|Home]] > [[Tutorials|Tutorials]]
 
-## First Steps - BVH Reading
+## Tutorial Nite Controller
 
 In this tutorial the general usage of the `nite_controller` of the Movement Analysis Engine is described. Skeleton data is received from a sensor and passed to a movement controller. In this tutorial the generated Labanotation score is written to a file (XML) and additionally, the score in translated to the Scalable Vector Graphics format.
 
