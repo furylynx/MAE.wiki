@@ -6,9 +6,10 @@
 
 On these pages, some tutorials are given on how the Movement Analysis Engine is used.
 
-1. [[First Steps - BVH Reading|BVHReading]]
-2. [[General BVH Reading|GeneralBVHReading]]
-3. More soon...
+1. [[First Steps - BVH Reading|Tutorial-BVHReading]]
+2. [[General BVH Reading|Tutorial-GeneralBVHReading]]
+3. [[NiTE Controller|Tutorial-NiteController]]
+4. More soon...
 
 
 See the projects in the [[samples|https://github.com/furylynx/MAE/tree/master/samples]] folder for more details.
