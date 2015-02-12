@@ -11,8 +11,12 @@ First, we need to create the nite controller to receive the skeleton data from t
 	//create the nite controller which is used to get the skeleton data from the sensor
 	mae::nite::nite_controller nitecontroller = mae::nite::nite_controller("SampleConfig.xml");
 
+The movement controller used for the processing was not created, yet. We create it now using the default values for buffer size, framerate and other options. The fl_movement_controller derives from the movement controller and features laban_sequence and the general_skeleton.
+
 	//create a movement controller to handle the skeleton data
 	mae::fl::fl_movement_controller mcontroller = mae::fl::fl_movement_controller();
+
+In the next step, we loop until a key is pressed in order to receive the skeleton data and hand it to the movement controller. The timestamp for the next frame is only used to be handed to the listeners and thus, can be set according to your needs. Here, we use zero. The nite controller returns a skeleton entry for each user. These entries can be null pointers, thus we have to check for `nullptr` and an empty vector before we can safely hand the data to the movement controller. The fact that missing frames are just omitted and therefore, the movement controller is not informed and will attach the received frames right after each other is ignored here.
 
 	//loop until a key is pressed
 	while (!nitecontroller.was_keyboard_hit())
@@ -28,8 +32,12 @@ First, we need to create the nite controller to receive the skeleton data from t
 		}
 	}
 
+Now the movement controller has processed all frames and a `laban_sequence` for the whole sequence was generated.
+
 	//get the generated laban sequence
 	std::shared_ptr<mae::fl::laban::laban_sequence> sequence = mcontroller.get_current_sequence();
+
+The last step is to print the XML and SVG file.
 
 	//print the sequence in the xml format
 	sequence->xml_file("file-tutorial-nite.laban");
@@ -42,4 +50,4 @@ First, we need to create the nite controller to receive the skeleton data from t
 
 See the source code [[here|https://github.com/furylynx/MAE/blob/master/samples/tutorial-nite/src/tutorial-nite.cpp]].
 
-[[Back to the tutorials page|Tutorials]] | [[Next (General BVH Reading)|Tutorial-Listeners]]
+[[Back to the tutorials page|Tutorials]] | [[Next (Listeners)|Tutorial-Listeners]]
