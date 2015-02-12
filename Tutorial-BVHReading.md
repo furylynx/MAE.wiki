@@ -36,7 +36,7 @@ In the next step, we iterate the skeleton data and hand it to the movement contr
 		mcontroller.next_frame(i, skeleton_data.at(i));
 	}
 
-Now the movement controller has processed all frames and a `laban_sequence` for the whole sequence was generated.
+Now, the movement controller has processed all frames and a `laban_sequence` for the whole sequence was generated.
 
 	//get the produced laban sequence
 	std::shared_ptr<mae::fl::laban::laban_sequence> sequence = mcontroller.get_current_sequence();
