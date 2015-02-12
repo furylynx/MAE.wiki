@@ -32,7 +32,7 @@ In the next step, we loop until a key is pressed in order to receive the skeleto
 		}
 	}
 
-Now the movement controller has processed all frames and a `laban_sequence` for the whole sequence was generated.
+Now, the movement controller has processed all frames and a `laban_sequence` for the whole sequence was generated.
 
 	//get the generated laban sequence
 	std::shared_ptr<mae::fl::laban::laban_sequence> sequence = mcontroller.get_current_sequence();
