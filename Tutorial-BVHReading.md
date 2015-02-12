@@ -12,7 +12,7 @@ First, we need to create the bvh controller to read the skeleton data from the f
 	//create a bvh controller for bvh file reading
 	mae::fl::bvh_controller reader = mae::fl::bvh_controller();
 
-Next, we can read the bvh file. For the present [[file|https://github.com/furylynx/MAE/blob/master/samples/tutorial-bvhreader/file.bvh]], the default specification can be used. For custom bvh files not in the format as created by the Movement Analysis Engine, a custom specification must be provided. This is discussed in the [[next tutorial|GeneralBVHReading]].
+Next, we can read the bvh file. For the present [[file|https://github.com/furylynx/MAE/blob/master/samples/tutorial-bvhreader/file.bvh]], the default specification can be used. For custom bvh files not in the format as created by the Movement Analysis Engine, a custom specification must be provided. This is discussed in the [[next tutorial|Tutorial-General-BVH-Reading]].
 
 	//read the bvh file 'file.bvh' present in the current directory
 	std::shared_ptr<mae::fl::bvh_data> data = reader.read_bvh_file("file.bvh", mae::fl::bvh_spec::default_spec());
