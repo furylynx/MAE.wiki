@@ -36,3 +36,10 @@ First, we need to create the nite controller to receive the skeleton data from t
 
 	//print the sequence in the svg format (landscape format, 1920x1080)
 	sequence->svg_file("file-tutorial-nite.svg", 1080, 1920);
+
+
+
+
+See the source code [[here|https://github.com/furylynx/MAE/blob/master/samples/tutorial-nite/src/tutorial-nite.cpp]].
+
+[[Back to the tutorials page|Tutorials]] | [[Next (General BVH Reading)|Tutorial-Listeners]]
