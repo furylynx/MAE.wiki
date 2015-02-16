@@ -37,7 +37,7 @@ Libraries are not required when you use the shipped binaries for MinGW.
 
 2) Clone the Git repository
 
-Type `git clone -b master` in terminal.
+Type `git clone -b master` (or use another branch, see [[branches|https://github.com/furylynx/MAE/branches]]) in terminal.
 
 3) Open the libmae project in eclipse
 
@@ -70,7 +70,7 @@ Libraries are not required when you use the shipped binaries for MinGW.
 
 2) (Clone the Git repository)
 
-Type `git clone -b master` in terminal.
+Type `git clone -b master` (or use another branch, see [[branches|https://github.com/furylynx/MAE/branches]]) in terminal.
 
 3) Open the libmae_eventing project in eclipse
 
@@ -105,7 +105,7 @@ Libraries are not required when you use the shipped binaries for MinGW.
 
 2) (Clone the Git repository)
 
-Type `git clone -b master` in terminal.
+Type `git clone -b master` (or use another branch, see [[branches|https://github.com/furylynx/MAE/branches]]) in terminal.
 
 3) Open the libmae_demo project in eclipse
 
@@ -140,7 +140,7 @@ Libraries are not required when you use the shipped binaries for MinGW.
 
 2) (Clone the Git repository)
 
-Type `git clone -b master` in terminal.
+Type `git clone -b master` (or use another branch, see [[branches|https://github.com/furylynx/MAE/branches]]) in terminal.
 
 3) Open the libmae_nite project in eclipse
 
