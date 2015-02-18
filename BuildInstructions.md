@@ -172,15 +172,13 @@ The following tools are required in order to build the Movement Analysis Engine 
 
 ### Building the Movement Analysis Engine using Autotools Scripts
 
-Do
+Download the [[sources|MAE-Sources]]. Extract the archives and do:
 
-1. ./configure --prefix=/usr/lib/
-2. make
-3. sudo make install
+1. `./configure --prefix=/usr/lib/`
+2. `make`
+3. `sudo make install`
 
-for each project beginning with the libmae project (it is required for all other libmae_* projects). Configure will check for the required libraries (see dependencies for each libmae* project).
-
-! Please note that the configure scripts are not available, yet.
+for each project beginning with the libmae project (it is required for all other libmae_* projects). The configure script will check for the required libraries (see dependencies for each libmae* project). `libmae_eventing` might require the boost library path to be set for the configure script (e.g. `./configure --prefix=/usr/lib/ --with-boost-libdir=/usr/lib/x86_64-linux-gnu`).
 
 ### Building the Movement Analysis Engine using Eclipse
 
