@@ -184,8 +184,10 @@ for each project beginning with the libmae project (it is required for all other
 **Prepare the GIT Code for Autotools Scripts**
 
 Type
-1. ./prepare_autotools.sh
-2. ./autogen.sh
+
+1. `./prepare_autotools.sh`
+2. `./autogen.sh`
+
 for each project to generate the configure scripts and makefiles. This requires autotools to be installed on your system (autoconf, automake, libtool, autoconf-archive).
 
 ### Building the Movement Analysis Engine using Eclipse
