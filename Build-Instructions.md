@@ -45,7 +45,7 @@ Type `git clone -b master` (or use another branch, see [[branches|https://github
 
 4) Setup eclipse to use MinGW
 
-MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and `make.exe` must be present.
+MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|Install-MinGW-On-Windows]], especially the PATH environment variable must be set and `make.exe` must be present.
 
 5) Modify Include/library directories
 
@@ -79,7 +79,7 @@ Open the libmae_eventing project in your workspace.
 
 4) Setup eclipse to use MinGW
 
-MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and `make.exe` must be present.
+MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|Install-MinGW-On-Windows]], especially the PATH environment variable must be set and `make.exe` must be present.
 
 5) Modify Include/library directories
 
@@ -114,7 +114,7 @@ Open the libmae_demo project in your workspace.
 
 4) Setup eclipse to use MinGW
 
-MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and `make.exe` must be present.
+MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|Install-MinGW-On-Windows]], especially the PATH environment variable must be set and `make.exe` must be present.
 
 5) Modify Include/library directories
 
@@ -149,7 +149,7 @@ Open the libmae_nite project in your workspace.
 
 4) Setup eclipse to use MinGW
 
-MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|InstallMinGWOnWindows]], especially the PATH environment variable must be set and `make.exe` must be present.
+MinGW is already chosen for build when selecting `Release-W64` build configuration (`Project > Build Configurations > Set Active > $RELEASE$`). MinGW must be installed as described [[here|Install-MinGW-On-Windows]], especially the PATH environment variable must be set and `make.exe` must be present.
 
 5) Modify Include/library directories
 
