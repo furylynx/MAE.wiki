@@ -7,7 +7,7 @@
 
 
 Continue with:
-* [[Getting Started|GettingStarted]]
+* [[Getting Started|Getting-Started]]
 * [[Documentation|Documentation]]
 * [[Tutorials|Tutorials]]
-* [[Change Logs|ChangeLogs]]
+* [[Change Logs|Change-Logs]]
