@@ -5,7 +5,7 @@
 ## Change Logs
 
 Below the change logs for each library part:
-* [[libmae|changelog_libmae]]
-* [[libmae_eventing|changelog_libmae_eventing]]
-* [[libmae_demo|changelog_libmae_demo]]
-* [[libmae_nite|changelog_libmae_nite]]
+* [[libmae|https://raw.githubusercontent.com/furylynx/MAE/master/libmae/ChangeLog]]
+* [[libmae_eventing|https://raw.githubusercontent.com/furylynx/MAE/master/libmae_eventing/ChangeLog]]
+* [[libmae_demo|https://raw.githubusercontent.com/furylynx/MAE/master/libmae_demo/ChangeLog]]
+* [[libmae_nite|https://raw.githubusercontent.com/furylynx/MAE/master/libmae_nite/ChangeLog]]
