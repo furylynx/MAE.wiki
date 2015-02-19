@@ -9,7 +9,7 @@ In the following detailed installation instruction on how to install/build the M
 If you want to compile the Movement Analysis Engine from sources see [[Build Instructions|Build-Instructions]]. If you want to know how to use the Movement Analysis Engine in your project go to the [[how-to|HowTo]] page.
 
 Binaries are provided for:
-* [[Windows|Windows-Binaries]]
+* [[Windows|MAE-Windows-Binaries]]
 
 Sources:
 * [[Sources|MAE-Sources]]
