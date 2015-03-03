@@ -128,7 +128,7 @@ Further modification are required when using other paths for the required librar
 
 **Dependencies**
 * libmae (see above)
-* [[OpenNI/NiTE|http://structure.io/openni]]
+* [[OpenNI/NiTE|http://structure.io/openni]] (OpenNI 1.5.7, NiTE 1.5.2, Sensor 5.1.6.6)
 
 Since the OpenNI project site was closed, OpenNI/NiTE binaries are harder to find. Typically they are shipped with depth sensors depending on OpenNI. Additionally, they can be found on different websites (search for "openni nite download"). However, libmae does not dependend on the NiTE skeleton. Not using NiTE requires you to implement your own skeleton generator from the raw sensor data (image+depth). An interesting project to be mentioned here is the [[Skeltrack|https://github.com/joaquimrocha/Skeltrack]] library.
 
