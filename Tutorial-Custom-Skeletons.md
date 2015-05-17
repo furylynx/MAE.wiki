@@ -10,7 +10,7 @@ The movement analysis engine allows developers to use custom skeletons in order 
  (3) Labanotation column definitions are needed
 
 
-###(1) a skeleton hierarchy
+###(1) A Skeleton Hierarchy
 
 A skeleton consists of joints which follow a hierarchy (e.g. left shoulder is the parent of the left elbow which is the parent of the left hand). Such a hierarchy is required when using a custom skeleton.
 
@@ -21,14 +21,14 @@ A hierarchy_element of a hierarchy is defined by its id. Furthermore, the name o
 To allow the generation of a torso basis (required for the laban_sequence_generator), torso joints must be marked as such. These joints should be joints that are part of the rigid body of the torso. If no torso joints are available, a torso basis must be provided for every frame (and the fl_skeleton_controller must be used manually to generate a fl_skeleton from the general_skeleton).
 
 
-###(2) bones to be regarded
+###(2) Bones to be regarded
 
 In order to define acting body parts that shall be regarded, bones must be defined and given to the movement_controller. Each bone describes a connection between two joints defined by the skeleton hierarchy. It can combine two neighboured joints, but is not restricted to this. This means that a bone can also describe a fictional bone between two joints (such as "left arm" from shoulder to hand). Bones can have a middle joint which allows the bone to be positioned "place middle" (see Labanotation). "Place middle" means that the ending joint of the bone is near the beginning joint (e.g. left hand on left shoulder).
 
 Bones are defined by their id and also have a name and the id's of the connected joints (2 for a "normal" bone and three for a bone including one or more joints).
 
 
-###(3) column definitions (the column in which the movement is written)
+###(3) Column Definitions
 
 The id of the column also defines which body part's movement is written to the column. It must be the same id as the bone whose movement is meant to be printed.
 The pre-sign is the pre sign that is used to describe the column in the Labanotation's way.
