@@ -10,7 +10,8 @@ On these pages, some tutorials are given on how the Movement Analysis Engine is 
 2. [[General BVH Reading|Tutorial-General-BVH-Reading]]
 3. [[NiTE Controller|Tutorial-Nite-Controller]]
 4. [[Listeners|Tutorial-Listeners]]
-5. More soon...
+5. [[Custom Skeletons|Tutorial-Custom-Skeletons]]
+6. More soon...
 
 
 See the projects in the [[samples|https://github.com/furylynx/MAE/tree/master/samples]] folder for more details.
