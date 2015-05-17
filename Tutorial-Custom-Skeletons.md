@@ -5,9 +5,10 @@
 ## Custom Skeletons
 
 The movement analysis engine allows developers to use custom skeletons in order to represent other object or to have a more detailed human body representation. Generating a custom skeleton requires some steps to perform:
- (1) A skeleton hierarchy is required
- (2) Bones to be regarded by the engine must be specified (defined between any two joints of the skeleton)
- (3) Labanotation column definitions are needed
+
+1. A skeleton hierarchy is required
+2. Bones to be regarded by the engine must be specified (defined between any two joints of the skeleton)
+3. Labanotation column definitions are needed
 
 
 ###(1) A Skeleton Hierarchy
