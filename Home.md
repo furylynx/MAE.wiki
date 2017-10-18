@@ -10,4 +10,3 @@ Continue with:
 * [[Getting Started|Getting-Started]]
 * [[Documentation|Documentation]]
 * [[Tutorials|Tutorials]]
-* [[Change Logs|Change-Logs]]
