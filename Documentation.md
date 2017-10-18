@@ -4,9 +4,10 @@
 
 ## Documentation
 
-The documentation for the Movement Analysis Engine and its extensions as well as tools are documented here.
+The documentation for the Movement Analysis Engine and its extensions as well as tools are documented [here](https://codedocs.xyz/furylynx/MAE/).
 
-For each libmae* library, doxygen comments are provided and can be found in the doxygen/ subfolder.
+To generate the code documentation locally, type:
+`doxygen mae.doxy`
 
-Furthermore, a tech report will be added here soon.
+The generated documentation can be found in the docs/ folder.
 
