@@ -24,7 +24,7 @@ There are two methods for receiving recognition events. Which method will be inv
 
 ### Main Method
 
-Initialization is done analogous to the [[BVH Reading Tutorial|Tutorial-BVH-Reading]]. To register the given sequence `swipe.laban`, we first create a `laban_reader`.
+Initialization is done analogously to the [[BVH Reading Tutorial|Tutorial-BVH-Reading]]. To register the given sequence `swipe.laban`, we first create a `laban_reader`.
 
 	//create a laban sequence reader
 	mae::fl::laban::laban_sequence_reader laban_reader;
