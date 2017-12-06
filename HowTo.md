@@ -56,18 +56,6 @@ The paths where required library binaries (e.g. *.so or *.dll) reside.
 * libmae + dependencies (already includes libxml++)
 * boost
 
-### Use libmae_nite
-
-**Includes**
-
-* libmae
-* OpenNI (1.x)
-
-**Library Paths**
-
-* libmae + dependencies (already includes libxml++)
-* OpenNI (1.x)
-
 ## Use Java MAE*Java Libraries
 
 Here, the usage of the MAE*Java Java wrappers is described.
@@ -76,6 +64,4 @@ Here, the usage of the MAE*Java Java wrappers is described.
 
 Include the MAEJava jar in your project (add it to the Java build path) and have the libmae binary and its dependencies available. This means that the folder in which the libmae binary resides must be in the search path of your system. This can be done by adding them to the environment variables (e.g. on Windows platforms added to the `PATH` or on linux systems added to the `LD_LIBRARY_PATH`) or having the binary present in the same folder as the compiled Java code. 
 
-### Use MAENiteJava
-
-Include the MAENiteJava and MAEJava jars in your project (add it to the Java build path) and have the libmae and libmae_nite binaries and their dependencies available. This means that the folders in which the libmae and libmae_nite binaries reside must be in the search path of your system. This can be done by adding them to the environment variables (e.g. on Windows platforms added to the `PATH` or on linux systems added to the `LD_LIBRARY_PATH`) or having the binaries present in the same folder as the compiled Java code. 
+___
