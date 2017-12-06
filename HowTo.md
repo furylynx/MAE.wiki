@@ -3,7 +3,7 @@
 [[Home|Home]] > [[Getting Started|Getting-Started]]
 
 
-## How-to
+## How-To
 
 Detailed instructions on how to use the Movement Analysis Engine are provided in here.
 
