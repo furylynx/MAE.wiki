@@ -180,7 +180,7 @@ make
 
 #### Export LD_LIBRARY_PATH for Binaries
 
-To run binaries, it might be required to point the LD_LIBRARY_PATH to the cmake install path:
+To run binaries, it might be required to point the LD_LIBRARY_PATH to the cmake install path (e.g. /usr/local/lib):
 
 `export LD_LIBRARY_PATH=/usr/local/lib/`
 
