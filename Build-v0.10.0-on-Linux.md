@@ -50,9 +50,9 @@ Install git,build-essential,java,groovy:
 
 `sudo apt install build-essential git openjdk-8-jdk groovy`
 
-Set JAVA_HOME environment variable, replace with your path to java:
+Set JAVA_HOME environment variable, replace with your path to java (e.g. `/usr/lib/jvm/java-8-openjdk-amd64`):
 
-`export JAVA_HOME="/path/to/java"`
+`export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"`
 
 Install cmake (>= 3.8). Currently Ubuntu does not ship with a compatible cmake, hence we install it manually (here, we install cmake v3.10, feel free to use the latest version):
 
