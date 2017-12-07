@@ -42,7 +42,7 @@ for each project beginning with the libmae project (it is required for all other
 
 ### Example: Building the Movement Analysis Engine on Ubuntu 16.04
 
-Note: Instead of exporting the environment variables, you may add them to your /etc/environment file or your profile (`~/.profile` or `~/.zprofile`).
+Note: Instead of exporting the environment variables, you may add them to your `/etc/environment` file or your profile (`~/.profile` or `~/.zprofile`).
 
 #### Preparations: Install Required Tools
 
