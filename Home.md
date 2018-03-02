@@ -10,3 +10,4 @@ Continue with:
 * [[Getting Started|Getting-Started]]
 * [[Documentation|Documentation]]
 * [[Tutorials|Tutorials]]
+* [[Troubleshooting|Troubleshooting]]
