@@ -5,7 +5,7 @@
 
 ## Build Instructions
 
-Detailed build instructions for different platforms are provided in here.
+Detailed build instructions for different platforms are provided in here. In case you have any trouble, see the [[Troubleshooting]] page first.
 
 ### Current
 
