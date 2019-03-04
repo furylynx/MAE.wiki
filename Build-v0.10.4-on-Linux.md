@@ -15,6 +15,7 @@ The following tools are required in order to build the Movement Analysis Engine.
 * java
 * groovy
 * gradle
+* maven
 * swig
 
 **Library Requirements**
@@ -46,9 +47,9 @@ Note: Instead of exporting the environment variables, you may add them to your `
 
 #### Preparations: Install Required Tools
 
-Install git, build-essential, java, groovy, gradle and cmake:
+Install git, build-essential, java, groovy, gradle, maven and cmake:
 
-`sudo apt install build-essential git openjdk-8-jdk groovy gradle cmake`
+`sudo apt install build-essential git openjdk-8-jdk groovy gradle maven cmake`
 
 Set JAVA_HOME environment variable, replace with your path to java (e.g. `/usr/lib/jvm/java-8-openjdk-amd64`):
 
@@ -80,7 +81,7 @@ make
 sudo make install
 ```
 
-Build libmae-java-wrapper (will be installed into loval maven repository)
+Build libmae-java-wrapper (will be installed into local maven repository)
 
 ```
 cd ../libmae-java-wrapper/
