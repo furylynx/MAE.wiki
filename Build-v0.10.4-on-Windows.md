@@ -60,7 +60,7 @@ Uncomment the line (remove the # from the line) and save the file.
 
 Next, you may start the mingw64 shell by starting `mingw64.exe` (typically `C:\tools\msys64\mingw64.exe`) and install make, build toolchain, as well as opencv, libxml++, boost and sdl2 by typing:
 
-`pacman -Sy git make ming-w64-x86_64-toolchain mingw-w64-x86_64-libxml++2.6 mingw-w64-x86_64-opencv mingw-w64-x86_64-boost mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-SDL2_ttf`
+`pacman -Sy git make ming-w64-x86_64-cmake ming-w64-x86_64-toolchain mingw-w64-x86_64-libxml++2.6 mingw-w64-x86_64-opencv mingw-w64-x86_64-boost mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-SDL2_ttf`
 
 When asked which to install, hit enter (installs default, namely all listed packages).
 
