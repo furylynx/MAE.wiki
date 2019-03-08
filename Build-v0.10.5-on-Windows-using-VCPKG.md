@@ -93,7 +93,7 @@ Clone the repository
 
 `git clone -b 'v0.10.5' --single-branch --depth 1 https://github.com/furylynx/MAE.git`
 
-and build libmae:
+and build libmae (**NOTE** `cmake --build . --target install --config Release` may require administrative privileges and hence, may require to be run in an elevated command prompt):
 
 ```
 cd MAE/libmae/
@@ -108,7 +108,7 @@ cd ../libmae-java-wrapper/
 gradle install
 ```
 
-Build libmae_demo:
+Build libmae_demo (**NOTE** `cmake --build . --target install --config Release` may require administrative privileges and hence, may require to be run in an elevated command prompt):
 
 ```
 cd ../libmae_demo/
@@ -116,7 +116,7 @@ cmake . -DCMAKE_TOOLCHAIN_FILE=C:\tools\vcpkg\scripts\buildsystems\vcpkg.cmake -
 cmake --build . --target install --config Release
 ```
 
-Build libmae_eventing:
+Build libmae_eventing (**NOTE** `cmake --build . --target install --config Release` may require administrative privileges and hence, may require to be run in an elevated command prompt):
 
 ```
 cd ../libmae_eventing/
