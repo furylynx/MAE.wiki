@@ -3,7 +3,7 @@
 [[Home|Home]] > [[Getting Started|Getting-Started]] > [[Build Instructions|Build-Instructions]]
 
 
-## Build v0.10.5 on Windows
+## Build v0.10.5 on Windows using MSYS2
 
 
 **Tool Requirements**
