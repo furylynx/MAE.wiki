@@ -64,7 +64,7 @@ Run the Visual Studio Installer and modify the Visual Studio Build Tools to inst
 
 #### Preparations: Install Required Libraries with VCPKG
 
-First, you need to clone, bootstrap and integrate VCPKG:
+First, you need to clone, bootstrap and integrate [VCPKG](https://github.com/Microsoft/vcpkg):
 
 ```
 git clone https://github.com/Microsoft/vcpkg.git C:\tools\
