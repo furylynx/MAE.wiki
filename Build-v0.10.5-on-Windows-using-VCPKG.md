@@ -139,7 +139,7 @@ cmake --build . --config Release
 Release\minimal-libmae.exe
 ```
 
-Build and run minimal libmae java sample (edit librarypath according to your system):
+Build and run minimal libmae java sample (edit librarypath according to your system). You may need to add "C:\Program Files\mae\bin" and "C:\tools\vcpkg\installed\x64-windows\bin" to your PATH environment variable:
 
 ```
 cd %HOMEPATH%/MAE/samples/minimal-libmae-java/
@@ -155,7 +155,7 @@ cmake --build . --config Release
 Release\laban-sequence-converter.exe
 ```
 
-Build and run minimal libmae csharp example:
+Build and run minimal libmae csharp example. You may need to add "C:\Program Files\mae\bin" and "C:\tools\vcpkg\installed\x64-windows\bin" to your PATH environment variable:
 
 ```
 cd %HOMEPATH%/MAE/samples/minimal-libmae-csharp/
