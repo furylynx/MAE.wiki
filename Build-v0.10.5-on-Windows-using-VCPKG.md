@@ -81,7 +81,7 @@ Now, you can install required packages:
 
 ```
 cd C:\tools\vcpkg
-.\vcpkg install opencv libxmlpp sdl2 sdl2-image sdl2-ttf boost-core boost-asio boost-system
+.\vcpkg install opencv libxmlpp sdl2 sdl2-image sdl2-ttf boost
 ```
 
 Go back to home:
