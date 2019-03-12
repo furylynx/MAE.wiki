@@ -161,7 +161,7 @@ Build and run minimal libmae csharp example. You may need to add "C:\Program Fil
 cd %HOMEPATH%/MAE/samples/minimal-libmae-csharp/
 cmake . -G "Visual Studio 15 2017 Win64"
 cmake --build . --config Release
-Release/minimal-libmae-csharp.exe
+Release\minimal-libmae-csharp.exe
 ```
 
 ___
