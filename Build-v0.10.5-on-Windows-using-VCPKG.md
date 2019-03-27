@@ -73,7 +73,7 @@ cd C:\tools\vcpkg\
 .\vcpkg integrate install
 ```
 
-Set the target architecture:
+Set the target architecture (feel free to add VCPKG_DEFAULT_TRIPLET to your system environment variables):
 
 `set VCPKG_DEFAULT_TRIPLET=x64-windows`
 
